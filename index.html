@@ -48,6 +48,7 @@
 
     html {
       scroll-behavior: smooth;
+      scroll-padding-top: 92px;
       background-color: var(--bg-base);
       color: var(--text-primary);
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -62,6 +63,12 @@
       line-height: 1.6;
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
+    }
+
+    section[id],
+    article[id],
+    div[id] {
+      scroll-margin-top: 92px;
     }
 
     a {
@@ -162,7 +169,7 @@
     .nav-desktop {
       display: none;
       align-items: center;
-      gap: 22px;
+      gap: 18px;
     }
 
     .nav-desktop a {
@@ -283,7 +290,7 @@
       color: var(--brand-gold);
     }
 
-    /* Hero conforme imagem de referência */
+    /* Hero */
     .hero-section {
       position: relative;
       padding: 44px 0 64px;
@@ -302,7 +309,6 @@
       align-items: start;
     }
 
-    /* Coluna Esquerda: Card com logo-acordeco na raiz + Botões */
     .hero-brand-column {
       display: flex;
       flex-direction: column;
@@ -350,7 +356,6 @@
       letter-spacing: -0.01em;
     }
 
-    /* Coluna Direita: Texto Institucional + Bloco Próximo Lançamento */
     .eyebrow-pill {
       display: inline-flex;
       align-items: center;
@@ -505,8 +510,8 @@
     }
 
     .section-header {
-      max-width: 720px;
-      margin-bottom: 42px;
+      max-width: 740px;
+      margin-bottom: 34px;
     }
 
     .section-kicker {
@@ -533,7 +538,209 @@
       color: var(--text-secondary);
     }
 
-    /* Pilares: Estruturar, Capacitar, Conectar a Oportunidades */
+    /* Seção Ecossistema (Cantores, Compositoras e Parceiros) */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .filter-btn {
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+      background-color: var(--bg-surface-2);
+      color: var(--text-secondary);
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--text-primary);
+    }
+
+    .filter-btn.is-active {
+      background: linear-gradient(135deg, var(--brand-gold) 0%, #C7870A 100%);
+      color: #0B1315;
+      border-color: transparent;
+      box-shadow: var(--shadow-gold);
+    }
+
+    .roster-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+    }
+
+    .roster-card {
+      background-color: var(--bg-surface-2);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .roster-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-strong);
+    }
+
+    .roster-card.is-hidden {
+      display: none;
+    }
+
+    .roster-top {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .roster-avatar {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 1.05rem;
+      border: 1px solid var(--border-strong);
+    }
+
+    .avatar-singer {
+      background-color: rgba(140, 59, 25, 0.28);
+      color: #F6A886;
+    }
+
+    .avatar-writer {
+      background-color: var(--brand-gold-soft);
+      color: var(--brand-gold);
+    }
+
+    .avatar-partner {
+      background-color: var(--emerald-soft);
+      color: #6EE7B7;
+      border-color: rgba(46, 139, 107, 0.45);
+    }
+
+    .roster-role-tag {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--brand-gold);
+      margin-bottom: 4px;
+    }
+
+    .roster-name {
+      margin: 0 0 4px;
+      font-size: 1.2rem;
+      font-weight: 900;
+      color: var(--text-primary);
+      line-height: 1.25;
+    }
+
+    .roster-subname {
+      display: block;
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: var(--brand-gold);
+      margin-top: 2px;
+    }
+
+    .roster-meta {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    .roster-meta-line {
+      display: block;
+    }
+
+    .roster-bio {
+      margin: 12px 0 0;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    /* Botões alinhados: Site em cima, redes sociais alinhadas logo abaixo */
+    .roster-links-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .site-row {
+      display: flex;
+    }
+
+    .site-row .social-pill {
+      width: 100%;
+      justify-content: center;
+      padding: 9px 14px;
+      font-size: 0.82rem;
+    }
+
+    .socials-row {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      align-items: stretch;
+    }
+
+    .socials-row.cols-4 {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .socials-row .social-pill {
+      width: 100%;
+      justify-content: center;
+      padding: 7px 10px;
+      font-size: 0.76rem;
+      white-space: nowrap;
+    }
+
+    .social-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background-color: var(--bg-base);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      font-size: 0.78rem;
+      font-weight: 700;
+      transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .social-pill:hover {
+      border-color: var(--brand-gold);
+      color: var(--brand-gold);
+      background-color: var(--bg-surface-3);
+    }
+
+    .social-pill.primary-site {
+      background-color: var(--brand-gold-soft);
+      border-color: var(--border-strong);
+      color: var(--brand-gold);
+    }
+
+    /* Pilares */
     .pillars-grid {
       display: grid;
       grid-template-columns: 1fr;
@@ -815,8 +1022,13 @@
         font-size: 2.55rem;
       }
 
+      .roster-grid,
       .pillars-grid {
         grid-template-columns: repeat(3, 1fr);
+      }
+
+      .socials-row.cols-4 {
+        grid-template-columns: repeat(4, 1fr);
       }
 
       .values-grid {
@@ -867,17 +1079,18 @@
   <!-- Cabeçalho sem logo -->
   <header class="site-header" id="topo">
     <div class="container header-inner">
-      <a href="#topo" class="brand-link">
+      <a href="#inicio" class="brand-link">
         <span class="brand-title"><span class="acordeco-brand"><span class="acordeco-letter-a">A</span>cord<span class="acordeco-letter-e">E</span>co</span></span>
-        <span class="brand-sub">CULTURA &amp; MÚSICA - SOROCABA E REGIÃO</span>
+        <span class="brand-sub">CULTURA &amp; MÚSICA</span>
       </a>
 
       <nav class="nav-desktop" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#ecossistema">Ecossistema</a>
         <a href="https://www.ghogigante.com.br" target="_blank" rel="noopener noreferrer">Gustavo Henrique</a>
         <a href="#pilares">Pilares</a>
         <a href="#valores">Valores</a>
         <a href="#parceiros">Parceiros</a>
-        <a href="#musicos">Músicos</a>
         <a href="#contato">Contato</a>
       </nav>
 
@@ -903,6 +1116,8 @@
     </div>
 
     <nav class="mobile-nav" id="mobileNav" aria-label="Navegação mobile">
+      <a href="#inicio">Início</a>
+      <a href="#ecossistema">Ecossistema (Cantores, Compositoras e Parceiros)</a>
       <a href="https://www.ghogigante.com.br" target="_blank" rel="noopener noreferrer">Gustavo Henrique — O Gigante</a>
       <a href="#pilares">Pilares (Estruturar, Capacitar, Conectar)</a>
       <a href="#valores">Nossos Valores</a>
@@ -921,10 +1136,9 @@
           <div class="hero-logo-frame">
             <img
               src="logo-acordeco.png"
-              alt="AcordEco — Projeto Cultural • Cultura &amp; Música - Sorocaba e Região"
+              alt="AcordEco — Projeto Cultural • Cultura &amp; Música"
               onerror="if (!this.dataset.triedJpg) { this.dataset.triedJpg = '1'; this.src = 'logo-acordeco.jpg'; } else { this.style.display = 'none'; document.getElementById('heroLogoFallbackSvg').style.display = 'block'; }"
             />
-            <!-- Fallback SVG caso o arquivo logo-acordeco ainda não esteja carregado -->
             <svg
               id="heroLogoFallbackSvg"
               style="display: none; width: 100%; max-width: 340px; height: auto;"
@@ -947,7 +1161,7 @@
                 PROJETO CULTURAL
               </text>
               <text x="180" y="372" text-anchor="middle" fill="#93A3A0" font-family="Inter, sans-serif" font-size="12" font-weight="600" letter-spacing="1.5">
-                CULTURA &amp; MÚSICA • SOROCABA E REGIÃO
+                CULTURA &amp; MÚSICA
               </text>
             </svg>
           </div>
@@ -967,8 +1181,8 @@
             >
               Sou Músico e Quero Estrutura
             </a>
-            <a href="#pilares" class="btn btn-secondary" style="width: 100%;">
-              Conhecer os Pilares
+            <a href="#ecossistema" class="btn btn-secondary" style="width: 100%;">
+              Ver Cantores, Compositoras e Parceiros
             </a>
           </div>
 
@@ -981,7 +1195,7 @@
         <!-- Coluna Direita: Texto Institucional + Bloco Próximo Lançamento -->
         <div>
           <div class="eyebrow-pill">
-            <span>CULTURA &amp; MÚSICA - SOROCABA E REGIÃO</span>
+            <span>CULTURA &amp; MÚSICA</span>
           </div>
 
           <h1 class="hero-title">
@@ -993,7 +1207,6 @@
             Unimos gestão estratégica, formação artística e conexão com o mercado para transformar projetos independentes em carreiras sólidas. Na linha de frente da nossa operação está o lançamento de <a href="https://www.ghogigante.com.br" target="_blank" rel="noopener noreferrer" class="external-link">Gustavo Henrique — O Gigante</a>, levando piseiro e forró com identidade regional e direção artística assinada por <a href="https://www.lulutop.com.br" target="_blank" rel="noopener noreferrer" class="external-link">Lulu Top</a>.
           </p>
 
-          <!-- Bloco Conhecer o Próximo Lançamento -->
           <div class="next-release-box">
             <div class="next-release-header">
               <span class="next-release-kicker">Próximo lançamento 2027 o Álbum: <span class="release-album-highlight">O Gigante Chegou</span></span>
@@ -1037,7 +1250,152 @@
       </div>
     </section>
 
-    <!-- Pilares Estratégicos: Estruturar, Capacitar, Conectar a Oportunidades -->
+    <!-- Apresentação Intuitiva: Cantores, Compositoras e Parceiros -->
+    <section class="section section-alt" id="ecossistema">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">Acesso Rápido e Reconhecimento</div>
+          <h2 class="section-title">Cantores, Compositoras e Parceiros</h2>
+          <p class="section-desc">
+            Conheça quem move a cena com o <span class="acordeco-brand"><span class="acordeco-letter-a">A</span>cord<span class="acordeco-letter-e">E</span>co</span> e acesse diretamente os sites e canais de cada projeto.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filtrar integrantes do ecossistema">
+          <button type="button" class="filter-btn is-active" data-filter="all">Todos</button>
+          <button type="button" class="filter-btn" data-filter="cantor">Cantores</button>
+          <button type="button" class="filter-btn" data-filter="compositora">Compositoras</button>
+          <button type="button" class="filter-btn" data-filter="parceiro">Parceiros</button>
+        </div>
+
+        <div class="roster-grid">
+          <!-- Cantor: Gustavo Henrique -->
+          <article class="roster-card" data-category="cantor">
+            <div>
+              <div class="roster-top">
+                <div class="roster-avatar avatar-singer" aria-hidden="true">🎤</div>
+                <div>
+                  <span class="roster-role-tag">Cantor • Piseiro &amp; Forró</span>
+                  <h3 class="roster-name">
+                    Gustavo Henrique
+                    <span class="roster-subname">O Gigante</span>
+                  </h3>
+                  <div class="roster-meta">
+                    <span class="roster-meta-line">Álbum: O Gigante Chegou</span>
+                    <span class="roster-meta-line">Sorocaba e Região</span>
+                  </div>
+                </div>
+              </div>
+              <p class="roster-bio">
+                Intérprete em destaque no catálogo regional, unindo energia de palco, repertório autoral inédito e agenda voltada a eventos e shows.
+              </p>
+            </div>
+
+            <div class="roster-links-stack">
+              <div class="site-row">
+                <a href="https://www.ghogigante.com.br" target="_blank" rel="noopener noreferrer" class="social-pill primary-site">
+                  🌐 Site Oficial
+                </a>
+              </div>
+              <div class="socials-row cols-4">
+                <a href="https://www.instagram.com/ghogigante" target="_blank" rel="noopener noreferrer" class="social-pill" title="Instagram @ghogigante">
+                  📸 IG
+                </a>
+                <a href="https://www.tiktok.com/@ghogigante" target="_blank" rel="noopener noreferrer" class="social-pill" title="TikTok @ghogigante">
+                  🎵 TT
+                </a>
+                <a href="https://www.youtube.com/@ghogigante" target="_blank" rel="noopener noreferrer" class="social-pill" title="YouTube @ghogigante">
+                  🎬 YT
+                </a>
+                <a href="https://www.facebook.com/ghogigante" target="_blank" rel="noopener noreferrer" class="social-pill" title="Facebook @ghogigante">
+                  👍 FB
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Compositora: Lulu Top -->
+          <article class="roster-card" data-category="compositora">
+            <div>
+              <div class="roster-top">
+                <div class="roster-avatar avatar-writer" aria-hidden="true">✍️</div>
+                <div>
+                  <span class="roster-role-tag">Compositora &amp; Direção Artística</span>
+                  <h3 class="roster-name">Lulu Top</h3>
+                  <div class="roster-meta">
+                    <span class="roster-meta-line">Registro CCB #357.916</span>
+                    <span class="roster-meta-line">Criação &amp; Repertório</span>
+                  </div>
+                </div>
+              </div>
+              <p class="roster-bio">
+                Assina composições e direção artística com identidade forte e conexão popular, estruturando repertórios com apelo comercial e cultural.
+              </p>
+            </div>
+
+            <div class="roster-links-stack">
+              <div class="site-row">
+                <a href="https://www.lulutop.com.br" target="_blank" rel="noopener noreferrer" class="social-pill primary-site">
+                  🌐 Site Oficial
+                </a>
+              </div>
+              <div class="socials-row cols-4">
+                <a href="https://www.instagram.com/lulutop.oficial" target="_blank" rel="noopener noreferrer" class="social-pill" title="Instagram @lulutop.oficial">
+                  📸 IG
+                </a>
+                <a href="https://www.tiktok.com/@lulutop.oficial" target="_blank" rel="noopener noreferrer" class="social-pill" title="TikTok @lulutop.oficial">
+                  🎵 TT
+                </a>
+                <a href="https://www.youtube.com/@lulutop.oficial" target="_blank" rel="noopener noreferrer" class="social-pill" title="YouTube @lulutop.oficial">
+                  🎬 YT
+                </a>
+                <a href="https://www.facebook.com/lulutop.oficial" target="_blank" rel="noopener noreferrer" class="social-pill" title="Facebook @lulutop.oficial">
+                  👍 FB
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Parceiros Regionais -->
+          <article class="roster-card" data-category="parceiro">
+            <div>
+              <div class="roster-top">
+                <div class="roster-avatar avatar-partner" aria-hidden="true">🤝</div>
+                <div>
+                  <span class="roster-role-tag">Parceiros &amp; Marcas Apoiadoras</span>
+                  <h3 class="roster-name">Rede Regional de Apoio</h3>
+                  <div class="roster-meta">
+                    <span class="roster-meta-line">Empresas, Espaços &amp; Instituições</span>
+                    <span class="roster-meta-line">Atuação Regional</span>
+                  </div>
+                </div>
+              </div>
+              <p class="roster-bio">
+                Parceiros que impulsionam palcos, ativações culturais e oportunidades reais para artistas locais. Sua marca pode ocupar lugar de destaque aqui.
+              </p>
+            </div>
+
+            <div class="roster-links-stack">
+              <div class="site-row">
+                <a href="#contato" data-select-profile="Empresa / Parceiro" class="social-pill primary-site cta-profile-trigger">
+                  🤝 Seja um Parceiro
+                </a>
+              </div>
+              <div class="socials-row">
+                <a href="#parceiros" class="social-pill">
+                  ✨ Ver Contrapartidas
+                </a>
+                <a href="#contato" data-select-profile="Instituição / Evento Cultural" class="social-pill cta-profile-trigger">
+                  🎪 Eventos
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pilares Estratégicos -->
     <section class="section" id="pilares">
       <div class="container">
         <div class="section-header">
@@ -1195,7 +1553,6 @@
             Preencha os campos abaixo. Sua mensagem será enviada diretamente para a nossa equipe e você verá a confirmação aqui na tela.
           </p>
 
-          <!-- Substitua SEU_ID abaixo pelo código do seu formulário no Formspree -->
           <form id="acordecoForm" action="https://formspree.io/f/SEU_ID" method="POST" novalidate>
             <input type="hidden" name="_subject" value="Novo contato pelo site AcordEco" />
 
@@ -1314,14 +1671,11 @@
     (function () {
       'use strict';
 
-      // Atualiza ano atual no rodapé
       var yearEl = document.getElementById('currentYear');
       if (yearEl) {
         yearEl.textContent = String(new Date().getFullYear());
       }
 
-      // Estiliza automaticamente todas as ocorrências de "AcordEco":
-      // 'A' em marrom ferrugem (#8C3B19) e 'E' em amarelo ouro (#E5A918)
       function stylizeAcordEcoInNode(rootNode) {
         if (!rootNode || !document.createTreeWalker) return;
 
@@ -1408,6 +1762,25 @@
         stylizeAcordEcoInNode(document.body);
       } catch (_err) {
         // Continua renderização normal caso o ambiente restrinja TreeWalker
+      }
+
+      // Filtro da seção Ecossistema (Cantores, Compositoras e Parceiros)
+      var filterBtns = document.querySelectorAll('.filter-btn');
+      var rosterCards = document.querySelectorAll('.roster-card');
+      if (filterBtns.length > 0 && rosterCards.length > 0) {
+        filterBtns.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var selected = btn.getAttribute('data-filter') || 'all';
+            filterBtns.forEach(function (b) {
+              b.classList.toggle('is-active', b === btn);
+            });
+            rosterCards.forEach(function (card) {
+              var cat = card.getAttribute('data-category');
+              var show = selected === 'all' || cat === selected;
+              card.classList.toggle('is-hidden', !show);
+            });
+          });
+        });
       }
 
       // Controle do menu mobile
